@@ -32,3 +32,28 @@ NEXT_PUBLIC_API_URL=http://localhost:4000
 
 - Backend: `yarn dev:backend` (http://localhost:4000)
 - Frontend: `yarn dev:frontend` (http://localhost:3000)
+
+
+
+
+## 📸 Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Add Student
+
+![Add Student](screenshots/add-student.png)
+
+### Edit Student
+
+![Edit Student](screenshots/edit-student.png)
+
+### Delete Confirmation
+
+![Delete Confirmation](screenshots/delete-dialog.png)
+
+### Search Students
+
+![Search Students](screenshots/search.png)
