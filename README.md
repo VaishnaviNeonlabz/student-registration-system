@@ -1,4 +1,4 @@
-# Student Management System
+# Student Registration System
 
 Monorepo for a Student Registration CRUD system built with NestJS, Next.js App Router, MongoDB, TypeScript, and Material UI.
 
